@@ -12,8 +12,18 @@
 
 下载子模块：git submodule update --init
 
-3.修改工程参数
+## 3.修改工程参数
+
+在终端输入“make menuconfig”，配置WiFi和摄像头参数
+
+![](https://github.com/donny681/other/blob/master/ESP32CAM/makemenuconfig.PNG)
+
+![](https://github.com/donny681/other/blob/master/ESP32CAM/pin.PNG)
+
+4.打开工程文件app_main.c，修改CAMERA_FRAME_SIZE，CAMERA_FRAME_SIZE格式（默认配置JPEG格式）
 
 
+
+5.
 
 
