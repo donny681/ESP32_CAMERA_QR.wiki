@@ -20,10 +20,11 @@
 
 ![](https://github.com/donny681/other/blob/master/ESP32CAM/pin.PNG)
 
-4.打开工程文件app_main.c，修改CAMERA_FRAME_SIZE，CAMERA_FRAME_SIZE格式（默认配置JPEG格式）
+4.打开工程文件app_main.c，修改CAMERA_FRAME_SIZE，CAMERA_FRAME_SIZE宏定义（默认配置JPEG格式）
 
+5.在终端输入“make flash monitor”，编译工程，并且烧录。
+![](https://github.com/donny681/other/blob/master/ESP32CAM/make%20monitor.PNG)
 
+6.查看串口信息，或者模组ip信息，然后输入http://模组ip地址+"/jpg"即可获取图像，## 请确保电脑，模组在同一个局域网下。
 
-5.
-
-
+例如本例子模组获取地址是192.168.40.137，在浏览器中输入“http://192.168.40.137/jpg”，即可收到图像信息
