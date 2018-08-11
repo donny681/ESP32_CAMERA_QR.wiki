@@ -26,8 +26,9 @@ ESP322-CAM是安信可最新推出一款开发板模组，只需要一个ESP32�
 
 现成虚拟机下载地址：http://wiki.ai-thinker.com/esp32/lubuntu
 
-本demo使用esp-idf版本是3.01-rc(c2b39f4a5f4234d3276bec40d42132589739d655)
-下载链接 https://github.com/espressif/esp-idf/releases/tag/v3.0.1-rc
+**本demo使用esp-idf版本是3.01-rc(c2b39f4a5f4234d3276bec40d42132589739d655)**
+
+**下载链接 https://github.com/espressif/esp-idf/releases/tag/v3.0.1-rc**
 
 ## 2.下载工程
 
