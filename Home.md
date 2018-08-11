@@ -1,6 +1,8 @@
 ### ESP32_CAMERA_QR使用教程
 前期准备
+
 1.串口工具
+
 2.杜邦线
 
 下载准备：
@@ -28,7 +30,7 @@
 
 ![](https://github.com/donny681/other/blob/master/ESP32CAM/pin.PNG)
 
-4.打开工程文件app_main.c，修改CAMERA_FRAME_SIZE，CAMERA_FRAME_SIZE宏定义（默认配置JPEG格式）
+4.打开工程文件app_main.c，修改CAMERA_FRAME_SIZE，CAMERA_FRAME_SIZE（照片大小）宏定义（默认配置JPEG格式）
 
 5.在终端输入“make flash monitor”，编译工程，并且烧录。
 ![](https://github.com/donny681/other/blob/master/ESP32CAM/make%20monitor.PNG)
