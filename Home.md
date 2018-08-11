@@ -1,6 +1,14 @@
 ### ESP32_CAMERA_QR使用教程
+前期准备
+1.串口工具
+2.杜邦线
+
+下载准备：
+请按照下面图片接线
+![](https://raw.githubusercontent.com/donny681/other/master/ESP32CAM/cam_uart.jpg)
 
 ## 1.搭建esp32开发环境
+
 自己搭建环境：https://esp-idf.readthedocs.io/zh_CN/latest/get-started/index.html
 
 现成虚拟机下载地址：http://wiki.ai-thinker.com/esp32/lubuntu
