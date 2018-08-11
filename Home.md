@@ -12,6 +12,11 @@ ESP322-CAM是安信可最新推出一款开发板模组，只需要一个ESP32�
 2.杜邦线
 
 3.安信可摄像头转接板
+
+4.本demo使用esp-idf版本是3.01-rc(c2b39f4a5f4234d3276bec40d42132589739d655)
+  下载链接 https://github.com/espressif/esp-idf/releases/tag/v3.0.1-rc
+
+
 下载准备：
 请按照下面图片接线
 ![](https://raw.githubusercontent.com/donny681/other/master/ESP32CAM/cam_uart.jpg)
