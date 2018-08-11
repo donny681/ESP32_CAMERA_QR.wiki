@@ -44,4 +44,10 @@ ESP322-CAM是安信可最新推出一款开发板模组，只需要一个ESP32�
 
 6.查看串口信息，或者模组ip信息，然后输入http://模组ip地址+"/jpg"即可获取图像，请确保电脑，模组在同一个局域网下。
 
-例如本例子模组获取地址是192.168.40.137，在浏览器中输入“http://192.168.40.137/jpg”，即可收到图像信息
+例如本例子模组获取地址是192.168.40.148，请看以下截图
+
+![](https://raw.githubusercontent.com/donny681/other/master/ESP32CAM/1533970506623.jpg)
+
+在浏览器中输入“http://192.168.40.148/jpg”，即可收到图像信息
+
+![](https://raw.githubusercontent.com/donny681/other/master/ESP32CAM/1533970572686.jpg)
